@@ -22,7 +22,7 @@ Displays the list of all installed packages.
 * **Target OS**<br>The Operating System that the package targets.
 * **Version**<br>Displays the package's Version number.
 * **Imported On**<br>Shows the date that the package was uploaded or Installed via the Package Library.
-* **Imported By**<br>Display the user that Installed / Uploaded the package.
+* **Imported By**<br>Displays the user that Installed / Uploaded the package.
 
 :::tip
 Hovering over the Information icon at the beginning of the package list entry provides a more detailed description.

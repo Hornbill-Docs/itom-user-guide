@@ -1,5 +1,5 @@
 # Creating a Package
-Hornbill ITOM provides you with the ability to create your own user-defined packages, of which you can use to create IT Automations and enhance Runbooks processes. This guide will take you through the basics of creating the different types of packages that are available, publishing and executing them. Packages can be as simple operation such as executing an OS command or executable thru to the creation of a complex script.
+Hornbill ITOM provides you with the ability to create your own user-defined packages, which you can use to create IT Automations and enhance Runbook processes. This guide will take you through the basics of creating the different types of packages that are available, publishing and executing them. Packages can be a simple operation such as executing an OS command or executable through to the creation of a complex script.
 
 Packages contain a number of operations that provide some functionality to be used within an IT Automation. In general, the operations contained within a package would relate in some form, i.e User Account Management (Create, Delete, Disable, Enable, etc.). However, it is completely up to yourself what operations are contained within a package. You could, for example, have a package called toolbox, which contains operations for User Management, TCP/IP Utilities, File Management etc. This would no doubt become a little confusing and difficult to manage in the long term.
 
@@ -15,7 +15,7 @@ Package operation command types:
 
 ## Run a Command
 1. From the ITOM page select Package Creator
-1. Click the New Pacakge button
+1. Click the New Package button
 1. Enter a Package name: TCP Utilities
 1. Set Target OS to Windows Universal
 1. Click Add Operation button
@@ -169,7 +169,7 @@ Package operation command types:
 1. Set the following attributes:
     * Required
     * Number
-    * Parameter Name: Dirve
+    * Parameter Name: Drive
     * Default value: C
     * Hint: Enter the Drive Letter.
 
@@ -217,7 +217,7 @@ Exit 0
 ```
 
 1. Click the Save Button
-1. Click on th Package Info Entry
+1. Click on the Package Info Entry
 1. Click Baseline button
 1. Select Version 1 via the Drop Down Adjacent to the Baseline button
 1. Click Package and Install drop down, and select Package and Install

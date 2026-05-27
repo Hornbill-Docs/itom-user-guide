@@ -21,7 +21,7 @@ There are three types of scheduled Jobs:
 * **Runbook Schedule**<br>Schedule a Runbook process, to orchestrate IT Automations.
 * **IT Automation Schedule**<br>Schedule an automation job to execute a single operation.
 
-For each job, the following sections will need to be completed, and depending on the type of job one of the following group of settings will appear and also required completion: Discovery, IT Automation or Runbook.
+For each job, the following sections will need to be completed, and depending on the type of job one of the following groups of settings will appear and will also require completion: Discovery, IT Automation or Runbook.
 
 ### Scheduled Job
 * **Name**<br>A Scheduled Job must be given a name, which does not have to be unique.
@@ -32,7 +32,7 @@ For each schedule, a Time Zone (Default is GMT) can be specified and the given s
 
 * **Run Once**<br>These Jobs are executed once at the scheduled time and will stay in the Job scheduling list with the status "Waiting" and once finished either "Completed" or "Failed". The scheduled date can be selected via the calendar control and the time from the drop-down buttons.
 * **Run Daily**<br>A Job can be run every day of the week at a particular time or for particular days in the week. It is also possible to specify that the schedule be executed x number of times (10 by default). Setting the option to "-1" enables the schedule never to expire.
-* **Run Monthly**<br>Monthly jobs can are scheduled to run on a particular date and then on the same day and time every month or particular months in the year.
+* **Run Monthly**<br>Monthly jobs are scheduled to run on a particular date and then on the same day and time every month or particular months in the year.
 * **Run Every Period**<br>This schedule allows for jobs to be executed every (n) minute(s) on specific weekdays in specific months.
 
 :::tip
@@ -66,7 +66,7 @@ Except for Run Once, each Job will be run a configurable number of times after w
 ## Log
 This view provides a list of logs for the selected job, including the Run ID, Log creation Timestamp and Status. This view is only available once the first scheduled job has been executed.
 
-A log entry will be created for each time the scheduled job is triggered and placed on the job queue. Clicking on the Run ID button i.e. [View Log 123] will reveal the log entry details. The details shown will differ dependant on the type of job that is scheduled and whether it succeeded or failed. All entries will contain a <jobId> tag which includes the ID of the Job placed on the queue. The ID can is used to identify a listing on the Job History list or the Job Queue, providing access to the Job Details, Monitoring, Console and Logs.
+A log entry will be created for each time the scheduled job is triggered and placed on the job queue. Clicking on the Run ID button i.e. [View Log 123] will reveal the log entry details. The details shown will differ dependant on the type of job that is scheduled and whether it succeeded or failed. All entries will contain a <jobId> tag which includes the ID of the Job placed on the queue. The ID can be used to identify a listing on the Job History list or the Job Queue, providing access to the Job Details, Monitoring, Console and Logs.
 
 The following are some examples of successful and error log entries.
 

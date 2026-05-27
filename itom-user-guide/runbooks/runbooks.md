@@ -17,12 +17,12 @@ The above actions are most likely conditional based on information passed to the
 * **Category**<br>Runbook Category.
 * **Created By**<br>The User that created the Runbook process.
 * **Created On**<br>Runbook Process creation date.
-* **Updated By**<br>The User that last updated the Rnbook process.
+* **Updated By**<br>The User that last updated the Runbook process.
 * **Published version**<br>Runbook published version number.
 * **Active State**<br>Identifies Active or De-Activated Runbooks.
 * **Action Buttons**<br>Enables actions to be executed on the adjacent Runbook.
     * ***Publish***<br>Open the Publishing Manager.
-    * ***Copy***<br>Createa a new copy of the Runbook.
+    * ***Copy***<br>Creates a new copy of the Runbook.
     * ***Rename***<br>Rename the Runbook.
     * ***Delete***<br>Delete the Runbook.
     * ***Invoke***<br>Execute the Runbook.
@@ -39,7 +39,7 @@ The above actions are most likely conditional based on information passed to the
 * **Delete**<br>Delete selected Runbook(s).
 
 ## Runbook Workflow
-One significant difference with the workflow, as used within Applications such as Service Manager, is the definition of input and output parameters. Runbook process can be called via an applications workflow, using a Runbook Process node where the process can set and use the parameters the same as for system nodes.
+One significant difference with the workflow, as used within Applications such as Service Manager, is the definition of input and output parameters. Runbook process can be called via an application's workflow, using a Runbook Process node where the process can set and use the parameters the same as for system nodes.
 
 ![Runbook List](/_books/itom-user-guide/runbooks/images/runbook-workflow.png)
 
@@ -67,5 +67,5 @@ The following nodes are available for use within the Runbook processes and funct
 * **Access Granted To**<br>Access can be granted based on Role, User or Group.
 
 :::tip
-IF the "Access Granted To" is set, the system will limit then the ability to run this particular Runbook to either specific users and those users who are members of the configured Groups
+IF the "Access Granted To" is set, the system will then limit the ability to run this particular Runbook to either specific users and those users who are members of the configured Groups
 :::

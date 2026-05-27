@@ -1,7 +1,7 @@
 # Inventory
 In Inventory, you can organize discovered devices, categorize them as managed or unmanaged, and remove them.
 
-Only managed devices can be used a targets for a job. Likewise, inventory details are only available for managed devices. 
+Only managed devices can be used as targets for a job. Likewise, inventory details are only available for managed devices. 
 
 When a device is discovered, it is initially marked as unmanaged. You can then manually mark the device as managed. 
 

@@ -1,6 +1,6 @@
 
 # Creating a Runbook
-Hornbill's ITOM Runbooks enables you to provide Orchestration by enabling more than one package operation to be executed as part of a process. Process logic can be applied to dictate whether an operation will be executed and the order of execution.
+Hornbill's ITOM Runbooks enable you to provide Orchestration by enabling more than one package operation to be executed as part of a process. Process logic can be applied to dictate whether an operation will be executed and the order of execution.
 
 ## Creating a Runbook Process
 1. From the ITOM page, select `Runbooks`
